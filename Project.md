@@ -4,14 +4,14 @@
 
 The plan includes creation of the game cum website which simulates all things Pokémon like Pokédex module which emulates the Pokédex (a detailed listings for Pokémon) from the game, Gym battles and a leaderboard for the users of the system.
 
-The basic game play remains similar to the original game. Players assume the role of Pokémon trainers and use their Pokémons to battle their opponents. In our game, the opponent is the Gym Leader which makes its moves automatically.
+The basic gameplay remains similar to the original game. Players assume the role of Pokémon trainers and use their Pokémons to battle their opponents. In this game, opponent is the Gym Leader which makes its moves automatically.
 
-Every attack reduces the Hit Points(HP) of the opponents Pokémon. A Pokémon gets knocked off if it's HP falls below 0.
-The player wins when opponent Pokémon is knocked off. Points in the form of berries, experience, health kit and a new Pokémon is gifted to the winner and added to his profile.
+Every attack reduces the Hit Points(HP) of the opponent's Pokémon. A Pokémon gets knocked off if it's HP falls below 0.
+The player wins when opponent Pokémon is knocked off. Points in the form of berries, experience, health kit and a new Pokémon is gifted to the winner and added to its profile.
 
 A playey builds its profile as it progresses through the game becoming stronger and making itself able for challenging stronger gym leaders.
 
-There are three users for the system namely trainer, gym leader and an admin.
+There are four types of users for the system namely trainer, gym leader and an admin.
 
 * A user without logging in can go through the Pokédex, see details, like/rate or give reviews/comments about Pokémon.
 * A logged in user i.e. trainer will get a starter Pokémon upon registration using which it can challenge the gym leaders. It can also buy berries, health kit for its Pokémons from the store with the points it has.
